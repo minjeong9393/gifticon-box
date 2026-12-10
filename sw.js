@@ -1,5 +1,5 @@
 /* 민정의 기프티콘 — 오프라인 캐시. 앱을 고치면 CACHE 이름을 올려 주세요. */
-const CACHE = 'gifticon-box-v1';
+const CACHE = 'gifticon-box-v2';
 const ASSETS = [
   './',
   './index.html',
