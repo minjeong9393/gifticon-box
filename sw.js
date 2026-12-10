@@ -1,14 +1,14 @@
 /* 민정의 기프티콘 — 오프라인 캐시. 앱을 고치면 CACHE 이름을 올려 주세요. */
-const CACHE = 'gifticon-box-v4';
+const CACHE = 'gifticon-box-v5';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.webmanifest?v=3',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png',
-  './favicon.png'
+  './manifest.webmanifest?v=4',
+  './icon-192.png?v=4',
+  './icon-512.png?v=4',
+  './icon-maskable-512.png?v=4',
+  './apple-touch-icon.png?v=4',
+  './favicon.png?v=4'
 ];
 
 self.addEventListener('install', (event) => {
