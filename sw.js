@@ -1,9 +1,9 @@
 /* 민정의 기프티콘 — 오프라인 캐시. 앱을 고치면 CACHE 이름을 올려 주세요. */
-const CACHE = 'gifticon-box-v3';
+const CACHE = 'gifticon-box-v4';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.webmanifest',
+  './manifest.webmanifest?v=3',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png',
