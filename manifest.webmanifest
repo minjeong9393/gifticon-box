@@ -1,0 +1,20 @@
+{
+  "name": "민정의 기프티콘",
+  "short_name": "기프티콘",
+  "description": "유효기간 D-day, 미사용·사용완료, 임박순 정렬, 금액권 잔액, 바코드 확대까지. 기기에만 저장되는 개인용 기프티콘 관리 앱.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#FDF7F4",
+  "theme_color": "#FDF7F4",
+  "categories": ["lifestyle", "utilities"],
+  "icons": [
+    { "src": "icon-192.png?v=1", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png?v=1", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png?v=1", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
